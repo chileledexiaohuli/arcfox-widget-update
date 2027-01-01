@@ -1,13 +1,14 @@
 {
-  "versionCode": 97,
-  "versionName": "0.16.42-xq39",
+  "versionCode": 96,
+  "versionName": "0.16.42-xq38",
   "minSdk": 23,
-  "url": "https://cdn.jsdelivr.net/gh/chileledexiaohuli/arcfox-widget-update@main/hgtv/hongguotv-kotlin-0.16.42-xq39-final-android6.apk",
-  "sha256": "ba2a8e8ea95231e3945f1391d953069c8ef67cf58d7a0054a6bfd1114c46a932",
-  "size": 3849091,
+  "url": "https://gitee.com/xiaoqi-yu/arcfox-widget-update/raw/master/hgtv/hongguotv-kotlin-0.16.42-xq38-android6.apk",
+  "sha256": "45a17af32cd8a4bf14cdc67d1e32e6ea7efae7dee3e9545d6b2ff5b2ac8061af",
+  "size": 3692075,
   "force": false,
   "notes": [
-    "更新源迁到 GitHub（jsDelivr 优先，raw.githubusercontent / github raw 兜底），与新的通道同源",
-    "保留 0.16.42-xq38 全部修复：详情缺失降级、老电视 HEIC 封面回退 jpeg、遥控器返回键、Keystore 登录态；界面与图标未改"
+    "合入上游 0.16.40：剧集详情缺失时不再报错、走降级重抓；老电视不认 HEIC 封面时自动换 jpeg 地址显示；遥控器返回键按一下就能返回（兼容 CEC/各厂商遥控时间戳）",
+    "合入上游 0.16.42：部分电视系统生成加密密钥失败导致登录态存不住，已修复（失败时改用导入的随机密钥，并在保存前校验可解密）",
+    "界面、图标、名称与既有定制均未改动"
   ]
 }
