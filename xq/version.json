@@ -1,0 +1,13 @@
+{
+  "versionCode": 2107,
+  "versionName": "1.9.3_2107",
+  "minVersionCode": 1944,
+  "url": "https://github.com/chileledexiaohuli/arcfox-widget-update/releases/download/xq-v1.9.3-2107/XiaoQi-v1.9.3-2107.apk",
+  "sha256": "3e81aba8dbe57026fe975b9ff36198187deba6ef5e29d6acc6ea21a2b39f1921",
+  "size": 20579034,
+  "force": false,
+  "notes": [
+    "更新源迁到 GitHub：jsdelivr -> raw -> Gitee 兜底",
+    "商店清单走小飞机永久分享，17款软件票据下载"
+  ]
+}
