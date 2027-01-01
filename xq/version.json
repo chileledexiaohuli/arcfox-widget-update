@@ -1,14 +1,14 @@
 {
-  "versionCode": 2118,
-  "versionName": "1.9.3_2118",
+  "versionCode": 2119,
+  "versionName": "1.9.3_2119",
   "minVersionCode": 1944,
-  "url": "https://github.com/chileledexiaohuli/arcfox-widget-update/releases/download/xq-v1.9.3_2118-2118/XiaoQi-v1.9.3_2118-2118.apk",
-  "sha256": "cfddf9b0d15f1905433c80d7519003f1e451de6876bcaee56f96319e434b9a4f",
+  "url": "https://github.com/chileledexiaohuli/arcfox-widget-update/releases/download/xq-v1.9.3_2119-2119/XiaoQi-v1.9.3_2119-2119.apk",
+  "sha256": "10356c1c473b63e262df549b2bcdf95d52579e5b8041de304ed851f9b4ce4c61",
   "size": 20304545,
   "force": false,
   "notes": [
-    "车机探针「本地保留天数」改为 30 / 90 / 180 / 360 / 720 / 1080 六档",
-    "改天数后会立即按新天数清理一次超期数据（选小值会删旧数据）",
-    "更新通道仍走 gh-proxy 镜像（清单与安装包多源回退）"
+    "修复：保留天数上限由 365 天放宽到 1080 天，720/1080 两档现在能选中并保存",
+    "车机探针「本地保留天数」六档：30 / 90 / 180 / 360 / 720 / 1080",
+    "改天数后会立即按新天数清理一次超期数据（选小值会删旧数据）"
   ]
 }
