@@ -1,16 +1,16 @@
 {
-  "versionCode": 694,
-  "versionName": "4.11.26",
-  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/chileledexiaohuli/arcfox-widget-update/main/apk/ARCROX-v4.11.26-694.apk",
-  "sha256": "14026e31af1ddc26dd1cae31f07e1136fb14596496c4a6a020e9e3acd2e954e6",
+  "versionCode": 695,
+  "versionName": "4.11.27",
+  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/chileledexiaohuli/arcfox-widget-update/main/apk/ARCROX-v4.11.27-695.apk",
+  "sha256": "213ff864f185ccd31c02f4eb51ccef077c2a8a0c48569cf04f5e63adccf6b51f",
   "size": 3971704,
   "force": false,
   "notes": [
-    "版本号 4.11.26（694）",
-    "去掉日志上报：不再联网、不再上传任何地方",
-    "按钮改为“生成日志”，点一下生成当前日志快照并提示保存位置",
-    "日志目录：/sdcard/Android/data/com.arcfoxplus.widget/files/logs",
-    "包内无任何令牌",
-    "功能与 4.11.24 一致，数据/设置全部保留"
+    "版本号 4.11.27（695）",
+    "日志改存内部存储根目录：ARCFOX日志 文件夹，文件管理器一眼可见",
+    "按钮文案直接显示位置：生成日志 · 内部存储/ARCFOX日志",
+    "新增所有文件访问权限（用于写入根目录），无权限时自动回落到应用私有目录",
+    "去掉日志上报，不再联网上传，包内无任何令牌",
+    "数据/设置全部保留"
   ]
 }
