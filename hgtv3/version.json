@@ -1,13 +1,13 @@
 {
-  "versionCode": 99,
-  "versionName": "0.16.42-xq41",
+  "versionCode": 100,
+  "versionName": "0.16.42-xq42",
   "minSdk": 23,
-  "url": "https://cdn.jsdelivr.net/gh/chileledexiaohuli/arcfox-widget-update@main/hgtv3/hongguotv-kotlin-0.16.42-xq41-android6.apk",
-  "sha256": "52de7f31aa9a729b5ecf88f2ee1b369db2e1f0f0e2ad4b058cf2b035e0c97240",
+  "url": "https://cdn.jsdelivr.net/gh/chileledexiaohuli/arcfox-widget-update@main/hgtv3/hongguotv-kotlin-0.16.42-xq42-android6.apk",
+  "sha256": "5928b4f9995493e42b564a342fa746193fdb5a1e187ba4afd49dd13191723cd6",
   "size": 3849091,
   "force": false,
   "notes": [
-    "清单源改为 ghproxy.net / gh-proxy 镜像优先（raw 直连在本网络已被墙），jsDelivr 与 raw 保留兜底",
-    "内容与 xq40 一致，界面、图标、应用名未改动"
+    "在线更新链路验证版：与 xq41 功能相同，仅版本号 +1",
+    "更新源候选：ghproxy 镜像 → gh-proxy 镜像 → jsDelivr → raw 直连"
   ]
 }
