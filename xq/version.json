@@ -1,14 +1,13 @@
 {
-  "versionCode": 2128,
-  "versionName": "1.9.3_2128",
+  "versionCode": 2129,
+  "versionName": "1.9.3_2129",
   "minVersionCode": 1944,
-  "url": "https://github.com/chileledexiaohuli/arcfox-widget-update/releases/download/xq-v1.9.3_2128-2128/XiaoQi-v1.9.3_2128-2128.apk",
-  "sha256": "d6c2b2a1517005886c04a8f63d4366ba166511b8ef16f928481281b729b7fc00",
+  "url": "https://github.com/chileledexiaohuli/arcfox-widget-update/releases/download/xq-v1.9.3_2129-2129/XiaoQi-v1.9.3_2129-2129.apk",
+  "sha256": "94fb0c229eab40569d3c6ab0831b2c1dcf8a3ea0e5aca5ae2be459d38bba2cd3",
   "size": 20304545,
   "force": false,
   "notes": [
-    "车机探针「车辆信号」行新增：当前电量 / 总电量（kWh）",
-    "电量改读可用能量属性（0x214019B5），不再误用含底部缓冲的包内总剩余能量",
-    "修复「本地保留」天数显示：冷启动与改完天数后都按实际天数显示，不再固定显示 30 天"
+    "修复：桌面嵌入界面在虚拟屏上不再强制整机屏幕常亮",
+    "其余代码与 2128 一致"
   ]
 }
