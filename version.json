@@ -1,16 +1,14 @@
 {
-  "versionCode": 689,
-  "versionName": "4.11.21",
-  "url": "https://cdn.jsdelivr.net/gh/chileledexiaohuli/arcfox-widget-update@main/apk/ARCROX-v4.11.21-689.apk",
-  "sha256": "6b282dbdeff79c8942e1d0f81d22d5ab172935acfd302175c3697bc4f360bbe3",
+  "versionCode": 690,
+  "versionName": "4.11.22",
+  "url": "https://cdn.jsdelivr.net/gh/chileledexiaohuli/arcfox-widget-update@main/apk/ARCROX-v4.11.22-690.apk",
+  "sha256": "f344db02559d4a5ff5e5f4fb0123f6e78c86dca7795379b2df418110ae5e18d4",
   "size": 3975800,
   "force": false,
   "notes": [
-    "版本号 4.11.21（689）",
-    "日志上传通道改到 GitHub（api.github.com Contents API，PUT）",
-    "行程 aid 写入改到 GitHub，读取走 GitHub API + jsdelivr",
-    "令牌在包内以混淆形式存放，dex 中无明文",
-    "更新检查三源回退",
+    "版本号 4.11.22（690）",
+    "更新流程验证版：日志上传已走 GitHub（logs/），行程 aid 写入走 GitHub",
+    "令牌混淆存放，dex 无明文",
     "功能与 4.11.16 一致，数据/设置全部保留"
   ]
 }
