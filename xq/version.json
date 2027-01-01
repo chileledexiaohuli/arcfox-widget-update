@@ -1,13 +1,13 @@
 {
-  "versionCode": 2108,
-  "versionName": "1.9.3_2108",
+  "versionCode": 2109,
+  "versionName": "1.9.3_2109",
   "minVersionCode": 1944,
-  "url": "https://github.com/chileledexiaohuli/arcfox-widget-update/releases/download/xq-v1.9.3-2108/XiaoQi-v1.9.3-2108.apk",
-  "sha256": "3b912c4113c334c08a3e13a3b4c0a83cca24fb6b86bcf6eb0f7a30e786101138",
+  "url": "https://github.com/chileledexiaohuli/arcfox-widget-update/releases/download/xq-v1.9.3-2109/XiaoQi-v1.9.3-2109.apk",
+  "sha256": "97be840e389872698ab98c2ce17d8607052166745dcec8cb17878b69516f5dee",
   "size": 20579034,
   "force": false,
   "notes": [
-    "更新源迁到 GitHub（raw 优先、jsdelivr 兜底、Gitee 死兜底）",
+    "小柒助手更新源迁到 GitHub（raw 优先，双实源 + Gitee 死兜底）",
     "商店清单走小飞机永久分享，17款软件票据下载"
   ]
 }
