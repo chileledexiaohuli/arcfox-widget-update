@@ -1,14 +1,16 @@
 {
-  "versionCode": 693,
-  "versionName": "4.11.25",
-  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/chileledexiaohuli/arcfox-widget-update/main/apk/ARCROX-v4.11.25-693.apk",
-  "sha256": "349e4968e4b6f905a9a461f87d5c0e62994c8246df0419732ee407a9500de165",
-  "size": 3975800,
+  "versionCode": 694,
+  "versionName": "4.11.26",
+  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/chileledexiaohuli/arcfox-widget-update/main/apk/ARCROX-v4.11.26-694.apk",
+  "sha256": "14026e31af1ddc26dd1cae31f07e1136fb14596496c4a6a020e9e3acd2e954e6",
+  "size": 3971704,
   "force": false,
   "notes": [
-    "版本号 4.11.25（693）",
-    "更新链路验证版（与 4.11.24 功能一致）",
-    "更新检查/下载走 gh-proxy，回退 testingcf / gcore",
-    "包内无任何令牌，日志存本地"
+    "版本号 4.11.26（694）",
+    "去掉日志上报：不再联网、不再上传任何地方",
+    "按钮改为“生成日志”，点一下生成当前日志快照并提示保存位置",
+    "日志目录：/sdcard/Android/data/com.arcfoxplus.widget/files/logs",
+    "包内无任何令牌",
+    "功能与 4.11.24 一致，数据/设置全部保留"
   ]
 }
