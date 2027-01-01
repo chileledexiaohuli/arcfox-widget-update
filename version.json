@@ -1,15 +1,16 @@
 {
-  "versionCode": 686,
-  "versionName": "4.11.18",
-  "url": "https://cdn.jsdelivr.net/gh/chileledexiaohuli/arcfox-widget-update@main/apk/ARCROX-v4.11.18.apk",
-  "sha256": "267cae3a79d2213689c6b29550532342c26b831faa52031514ecfff2e5d1174d",
-  "size": 3971704,
+  "versionCode": 689,
+  "versionName": "4.11.21",
+  "url": "https://cdn.jsdelivr.net/gh/chileledexiaohuli/arcfox-widget-update@main/apk/ARCROX-v4.11.21-689.apk",
+  "sha256": "6b282dbdeff79c8942e1d0f81d22d5ab172935acfd302175c3697bc4f360bbe3",
+  "size": 3975800,
   "force": false,
   "notes": [
-    "版本号 4.11.18（686）",
-    "修复：上一版打包丢失 classes9.dex 导致启动闪退",
-    "去掉调试标记 debuggable，正式包",
-    "更新检查三源回退（jsdelivr → GitHub raw → Gitee）",
+    "版本号 4.11.21（689）",
+    "日志上传通道改到 GitHub（api.github.com Contents API，PUT）",
+    "行程 aid 写入改到 GitHub，读取走 GitHub API + jsdelivr",
+    "令牌在包内以混淆形式存放，dex 中无明文",
+    "更新检查三源回退",
     "功能与 4.11.16 一致，数据/设置全部保留"
   ]
 }
