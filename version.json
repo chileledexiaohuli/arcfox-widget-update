@@ -1,14 +1,15 @@
 {
-  "versionCode": 685,
-  "versionName": "4.11.17",
-  "url": "https://cdn.jsdelivr.net/gh/chileledexiaohuli/arcfox-widget-update@main/apk/ARCROX-v4.11.17.apk",
-  "sha256": "08a5827aeffbc001bf72efa6953c47c738a444b3d74cb9656ec926f7d34b9837",
+  "versionCode": 686,
+  "versionName": "4.11.18",
+  "url": "https://cdn.jsdelivr.net/gh/chileledexiaohuli/arcfox-widget-update@main/apk/ARCROX-v4.11.18.apk",
+  "sha256": "267cae3a79d2213689c6b29550532342c26b831faa52031514ecfff2e5d1174d",
   "size": 3971704,
   "force": false,
   "notes": [
-    "版本号 4.11.17（685）",
-    "去掉调试标记 debuggable，改正式包",
-    "更新检查改为三源自动回退（jsdelivr → GitHub raw → Gitee）",
-    "内容与 4.11.16 一致，未改定位/行程逻辑"
+    "版本号 4.11.18（686）",
+    "修复：上一版打包丢失 classes9.dex 导致启动闪退",
+    "去掉调试标记 debuggable，正式包",
+    "更新检查三源回退（jsdelivr → GitHub raw → Gitee）",
+    "功能与 4.11.16 一致，数据/设置全部保留"
   ]
 }
