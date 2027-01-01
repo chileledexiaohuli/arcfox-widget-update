@@ -1,14 +1,14 @@
 {
-  "versionCode": 2119,
-  "versionName": "1.9.3_2119",
+  "versionCode": 2128,
+  "versionName": "1.9.3_2128",
   "minVersionCode": 1944,
-  "url": "https://github.com/chileledexiaohuli/arcfox-widget-update/releases/download/xq-v1.9.3_2119-2119/XiaoQi-v1.9.3_2119-2119.apk",
-  "sha256": "10356c1c473b63e262df549b2bcdf95d52579e5b8041de304ed851f9b4ce4c61",
+  "url": "https://github.com/chileledexiaohuli/arcfox-widget-update/releases/download/xq-v1.9.3_2128-2128/XiaoQi-v1.9.3_2128-2128.apk",
+  "sha256": "d6c2b2a1517005886c04a8f63d4366ba166511b8ef16f928481281b729b7fc00",
   "size": 20304545,
   "force": false,
   "notes": [
-    "修复：保留天数上限由 365 天放宽到 1080 天，720/1080 两档现在能选中并保存",
-    "车机探针「本地保留天数」六档：30 / 90 / 180 / 360 / 720 / 1080",
-    "改天数后会立即按新天数清理一次超期数据（选小值会删旧数据）"
+    "车机探针「车辆信号」行新增：当前电量 / 总电量（kWh）",
+    "电量改读可用能量属性（0x214019B5），不再误用含底部缓冲的包内总剩余能量",
+    "修复「本地保留」天数显示：冷启动与改完天数后都按实际天数显示，不再固定显示 30 天"
   ]
 }
