@@ -1,0 +1,13 @@
+{
+  "versionCode": 99,
+  "versionName": "0.16.42-xq41",
+  "minSdk": 23,
+  "url": "https://cdn.jsdelivr.net/gh/chileledexiaohuli/arcfox-widget-update@main/hgtv3/hongguotv-kotlin-0.16.42-xq41-android6.apk",
+  "sha256": "ae2e3178113e38f65a7a560f31635bfc60d932c7ab9abedc69fd0e5c46a31d6f",
+  "size": 3849091,
+  "force": false,
+  "notes": [
+    "更新源候选顺序改为 raw.githubusercontent 优先、jsDelivr 其次（jsDelivr 对同一路径有长缓存，会读到旧清单）",
+    "内容与 xq40 一致，界面/图标/应用名未变"
+  ]
+}
