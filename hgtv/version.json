@@ -2,12 +2,12 @@
   "versionCode": 97,
   "versionName": "0.16.42-xq39",
   "minSdk": 23,
-  "url": "https://raw.githubusercontent.com/chileledexiaohuli/arcfox-widget-update/main/hgtv/hongguotv-kotlin-0.16.42-xq39-android6.apk",
-  "sha256": "cd2d2b4c34f3dcdebbd30fd23c9c823ab0b361792e83cae344886b50ebedf71b",
+  "url": "https://cdn.jsdelivr.net/gh/chileledexiaohuli/arcfox-widget-update@main/hgtv/hongguotv-kotlin-0.16.42-xq39-android6.apk",
+  "sha256": "ba2a8e8ea95231e3945f1391d953069c8ef67cf58d7a0054a6bfd1114c46a932",
   "size": 3849091,
   "force": false,
   "notes": [
-    "更新源迁到 GitHub（raw 优先 + github/raw 兜底），与原通道同样的分流方式",
-    "0.16.42-xq38 的修复全部保留：详情缺失降级、老电视 HEIC 封面回退 jpeg、遥控器返回键、Keystore 登录态保存；界面与图标未改动"
+    "更新源迁到 GitHub（jsDelivr 优先，raw.githubusercontent 与 github raw 兜底），与新的通道同源",
+    "保留 0.16.42-xq38 全部修复：详情缺失降级、老电视 HEIC 封面回退 jpeg、遥控器返回键、Keystore 登录态；界面图标未改"
   ]
 }
