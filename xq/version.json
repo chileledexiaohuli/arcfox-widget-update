@@ -1,14 +1,14 @@
 {
-  "versionCode": 2113,
-  "versionName": "1.9.3_2113",
+  "versionCode": 2115,
+  "versionName": "1.9.3_2115",
   "minVersionCode": 1944,
-  "url": "https://github.com/chileledexiaohuli/arcfox-widget-update/releases/download/xq-v1.9.3_2113-2113/XiaoQi-v1.9.3_2113-2113.apk",
-  "sha256": "c66edef4daad05d8df8a5f2a714fc4aa335ddb6f904f9013da6c2a986b90dd3f",
-  "size": 20579034,
+  "url": "https://github.com/chileledexiaohuli/arcfox-widget-update/releases/download/xq-v1.9.3_2115-2115/XiaoQi-v1.9.3_2115-2115.apk",
+  "sha256": "aab6d56a349cc255f81da53e45d50ddd3d4b3aac3835020874aab8cec4275dfa",
+  "size": 20304545,
   "force": false,
   "notes": [
-    "AEB 开关状态持久化：开机/重启后自动恢复上次设置（开着一只开，关着一只关）",
-    "修 restoreNow 启用判断与 policy=2 分支",
-    "商店清单走小飞机永久分享"
+    "修复车机探针打开闪退",
+    "探针/扫码相关类打进子目录dex导致类找不到，已修正为根目录dex11",
+    "商店下载链接同步更换（小柒助手/小柒红果/高德）"
   ]
 }
