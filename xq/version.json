@@ -1,14 +1,14 @@
 {
-  "versionCode": 2115,
-  "versionName": "1.9.3_2115",
+  "versionCode": 2117,
+  "versionName": "1.9.3_2117",
   "minVersionCode": 1944,
-  "url": "https://github.com/chileledexiaohuli/arcfox-widget-update/releases/download/xq-v1.9.3_2115-2115/XiaoQi-v1.9.3_2115-2115.apk",
-  "sha256": "aab6d56a349cc255f81da53e45d50ddd3d4b3aac3835020874aab8cec4275dfa",
+  "url": "https://github.com/chileledexiaohuli/arcfox-widget-update/releases/download/xq-v1.9.3_2117-2117/XiaoQi-v1.9.3_2117-2117.apk",
+  "sha256": "e192497910ddfa0150384d6651965e000e83242b3bf5dde9516422e67d665fc7",
   "size": 20304545,
   "force": false,
   "notes": [
-    "修复车机探针打开闪退",
-    "探针/扫码相关类打进子目录dex导致类找不到，已修正为根目录dex11",
-    "商店下载链接同步更换（小柒助手/小柒红果/高德）"
+    "更新通道加速：清单走 gh-proxy 镜像，gh-proxy.com → ghproxy.net → gcore.jsdelivr 三级回退",
+    "安装包下载走镜像：gh-proxy.com → gh-proxy.org → 原始直链，Gitee 死链已删除",
+    "功能与 2115 一致（车机探针闪退修复 + 商店链接换新）"
   ]
 }
