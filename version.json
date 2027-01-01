@@ -1,15 +1,14 @@
 {
-  "versionCode": 692,
-  "versionName": "4.11.24",
-  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/chileledexiaohuli/arcfox-widget-update/main/apk/ARCROX-v4.11.24-692.apk",
-  "sha256": "a938c7f6254c759670b5433eeee5a26e377479c46f3428132aa8cd2d42e8a95e",
+  "versionCode": 693,
+  "versionName": "4.11.25",
+  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/chileledexiaohuli/arcfox-widget-update/main/apk/ARCROX-v4.11.25-693.apk",
+  "sha256": "349e4968e4b6f905a9a461f87d5c0e62994c8246df0419732ee407a9500de165",
   "size": 3975800,
   "force": false,
   "notes": [
-    "版本号 4.11.24（692）",
-    "已彻底去除包内任何 GitHub 令牌（日志只存手机本地）",
-    "更新检查/下载走 gh-proxy 镜像，回退 testingcf / gcore",
-    "行程 aid 读取走 GitHub 公开接口（无需令牌）",
-    "功能与 4.11.16 一致，数据/设置全部保留"
+    "版本号 4.11.25（693）",
+    "更新链路验证版（与 4.11.24 功能一致）",
+    "更新检查/下载走 gh-proxy，回退 testingcf / gcore",
+    "包内无任何令牌，日志存本地"
   ]
 }
