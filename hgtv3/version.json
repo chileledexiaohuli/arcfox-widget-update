@@ -1,0 +1,14 @@
+{
+  "versionCode": 98,
+  "versionName": "0.16.42-xq40",
+  "minSdk": 23,
+  "url": "https://cdn.jsdelivr.net/gh/chileledexiaohuli/arcfox-widget-update@main/hgtv3/hongguotv-kotlin-0.16.42-xq40-android6.apk",
+  "sha256": "09d563ce1837d27193c677f317daaa370503afe3a327b92590f5a43eea927cb7",
+  "size": 3849091,
+  "force": false,
+  "notes": [
+    "更新通道改到新的清单目录（hgtv3），避免 CDN 旧缓存导致读到过期清单",
+    "包内版本常量已与清单一致，检查更新后不会再出现“装了还是旧版本号”",
+    "内容仍是 0.16.42：详情缺失降级、老电视 HEIC 封面回退 jpeg、遥控器返回键、Keystore 登录态；界面与图标未改"
+  ]
+}
