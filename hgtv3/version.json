@@ -1,13 +1,14 @@
 {
-  "versionCode": 100,
-  "versionName": "0.16.42-xq42",
+  "versionCode": 101,
+  "versionName": "0.16.42-xq43",
   "minSdk": 23,
-  "url": "https://cdn.jsdelivr.net/gh/chileledexiaohuli/arcfox-widget-update@main/hgtv3/hongguotv-kotlin-0.16.42-xq42-android6.apk",
-  "sha256": "5928b4f9995493e42b564a342fa746193fdb5a1e187ba4afd49dd13191723cd6",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/chileledexiaohuli/arcfox-widget-update/main/hgtv3/hongguotv-kotlin-0.16.42-xq43-android6.apk",
+  "sha256": "f4b94e01a4d85e45aad736a36a52ac137d5990797e998c6ca3575424cbb6fc10",
   "size": 3849091,
   "force": false,
   "notes": [
-    "在线更新链路验证版：与 xq41 功能相同，仅版本号 +1",
-    "更新源候选：ghproxy 镜像 → gh-proxy 镜像 → jsDelivr → raw 直连"
+    "更新通道换成和小柒助手同一套加速：清单走 gh-proxy.com → ghproxy.net → gcore.jsdelivr → gh-proxy.org",
+    "安装包下载同样走 gh-proxy 镜像，不再用 cdn.jsdelivr 直链",
+    "功能与 xq42 相同，界面/图标/应用名未改"
   ]
 }
