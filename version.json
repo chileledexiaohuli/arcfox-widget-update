@@ -1,0 +1,9 @@
+{
+  "versionCode": 685,
+  "versionName": "4.11.17",
+  "url": "https://cdn.jsdelivr.net/gh/chileledexiaohuli/arcfox-widget-update@main/apk/ARCROX-v4.11.17.apk",
+  "sha256": "8424591a07ac2b3983a1ec73afdf95cd1e8e80b8c9ef4d58d3c4a854ee5111cc",
+  "size": 3664446,
+  "force": false,
+  "notes": ["版本号 4.11.17（685）", "去掉调试标记 debuggable，改正式包", "更新检查改为三源自动回退（jsdelivr → GitHub raw → Gitee）", "内容与 4.11.16 一致，未改定位/行程逻辑"]
+}
