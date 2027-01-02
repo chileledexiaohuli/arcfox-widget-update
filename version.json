@@ -1,16 +1,14 @@
 {
-  "versionCode": 697,
-  "versionName": "4.11.29",
-  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/chileledexiaohuli/arcfox-widget-update/main/apk/ARCROX-v4.11.29-697.apk",
-  "sha256": "e55be2e0e7b1cbdfef74ebafce9a969984ce615b80b3a11647b6dc301a52f2b1",
+  "versionCode": 698,
+  "versionName": "4.11.30",
+  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/chileledexiaohuli/arcfox-widget-update/main/apk/ARCROX-v4.11.30-698.apk",
+  "sha256": "93e7a331ad33a8a4f37de14d6fdb074d27f79c2fd138811206d2961c36fa7ab3",
   "size": 3971704,
   "force": false,
   "notes": [
-    "版本号 4.11.29（697）",
-    "日志改存到“下载/ARCFOX日志”文件夹，文件管理器直接可见",
-    "不需要“所有文件访问”权限，安装即可用，也不再申请任何存储权限",
-    "按钮文案直接显示位置：生成日志 · 下载/ARCFOX日志",
-    "同名文件自动覆盖，不会堆一堆重复副本",
-    "无任何联网上报，包内无令牌"
+    "版本号 4.11.30（698）",
+    "车况页新增“电量”“健康度”两项（续航卡片下方），仅开启探针的用户可见",
+    "读取行程数据时顺带读取探针上报的电量(kWh)与健康度(%)，未拿到数据时显示 --",
+    "未开启探针的用户不显示这两项"
   ]
 }
