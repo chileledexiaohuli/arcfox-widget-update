@@ -1,14 +1,14 @@
 {
-  "versionCode": 698,
-  "versionName": "4.11.30",
-  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/chileledexiaohuli/arcfox-widget-update/main/apk/ARCROX-v4.11.30-698.apk",
-  "sha256": "93e7a331ad33a8a4f37de14d6fdb074d27f79c2fd138811206d2961c36fa7ab3",
+  "versionCode": 699,
+  "versionName": "4.11.31",
+  "url": "https://gh-proxy.org/https://raw.githubusercontent.com/chileledexiaohuli/arcfox-widget-update/main/apk/ARCROX-v4.11.31-699.apk",
+  "sha256": "ec4b567ebe0fdc1930476ea801d0357906f3946572951a31e7b81d89aa0dec55",
   "size": 3971704,
   "force": false,
   "notes": [
-    "版本号 4.11.30（698）",
-    "车况页新增“电量”“健康度”两项（续航卡片下方），仅开启探针的用户可见",
-    "读取行程数据时顺带读取探针上报的电量(kWh)与健康度(%)，未拿到数据时显示 --",
-    "未开启探针的用户不显示这两项"
+    "版本号 4.11.31（699）",
+    "车况页新增“电量”“健康度”，仅开启探针的用户可见",
+    "读取行程数据时顺带读取探针的电量与健康度并保存，新数据自动覆盖",
+    "首次无数据时默认显示 57.1 kWh / 98.2%"
   ]
 }
