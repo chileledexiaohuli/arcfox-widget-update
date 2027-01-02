@@ -1,13 +1,13 @@
 {
-  "versionCode": 2129,
-  "versionName": "1.9.3_2129",
+  "versionCode": 2131,
+  "versionName": "1.9.3_2131",
   "minVersionCode": 1944,
-  "url": "https://github.com/chileledexiaohuli/arcfox-widget-update/releases/download/xq-v1.9.3_2129-2129/XiaoQi-v1.9.3_2129-2129.apk",
-  "sha256": "94fb0c229eab40569d3c6ab0831b2c1dcf8a3ea0e5aca5ae2be459d38bba2cd3",
+  "url": "https://github.com/chileledexiaohuli/arcfox-widget-update/releases/download/xq-v1.9.3_2131-2131/XiaoQi-v1.9.3_2131-2131.apk",
+  "sha256": "73b5ba298ebb42ab25e29c88a730b70e79bc4420ae9fd66b7a90dc355bc0852b",
   "size": 20304545,
   "force": false,
   "notes": [
-    "修复：桌面嵌入界面在虚拟屏上不再强制整机屏幕常亮",
-    "其余代码与 2128 一致"
+    "轨迹/上传数据加密新增当前电量、总电量、电池健康度三列",
+    "解析端按行 split 长度兼容旧 5 列行"
   ]
 }
