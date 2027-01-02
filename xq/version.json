@@ -1,13 +1,15 @@
 {
-  "versionCode": 2131,
-  "versionName": "1.9.3_2131",
+  "versionCode": 2133,
+  "versionName": "1.9.3_2133",
   "minVersionCode": 1944,
-  "url": "https://github.com/chileledexiaohuli/arcfox-widget-update/releases/download/xq-v1.9.3_2131-2131/XiaoQi-v1.9.3_2131-2131.apk",
-  "sha256": "73b5ba298ebb42ab25e29c88a730b70e79bc4420ae9fd66b7a90dc355bc0852b",
+  "url": "https://github.com/chileledexiaohuli/arcfox-widget-update/releases/download/xq-v1.9.3_2133-2133/XiaoQi-v1.9.3_2133-2133.apk",
+  "sha256": "bda680e58862e1a82679760527b5b6c723bf0938db9b41f77638c553d8e09a55",
   "size": 20304545,
   "force": false,
   "notes": [
-    "轨迹/上传数据加密新增当前电量、总电量、电池健康度三列",
-    "解析端按行 split 长度兼容旧 5 列行"
+    "去掉电池健康度（估算不准，按用户要求移除）",
+    "探针页车辆信号只显示当前电量与总电量",
+    "上传统计保留原有列数，第8列固定 -1",
+    "额定容量按钮一并移除"
   ]
 }
